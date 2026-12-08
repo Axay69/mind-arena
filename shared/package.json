@@ -1,0 +1,13 @@
+{
+  "name": "@mind-arena/shared",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-strip-types --test games/equation-lights/engine.test.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

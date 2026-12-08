@@ -2105,6 +2105,12 @@ Build separate AI approaches according to the game type:
 
 ---
 
+### Additional / Quick-Add Games (To Expand Later)
+
+- **Word 500** (`https://word500.com/`): Classic 5-letter word deduction game (like the original web version: guess the secret 5-letter word using letter/position feedback).
+
+---
+
 # 7. Suggested MVP and build order
 
 ## Do not build all 38 immediately
